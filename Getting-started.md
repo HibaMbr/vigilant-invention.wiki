@@ -1,4 +1,5 @@
 ksjfdnvjhbfdlvnldwfkjvnldfjvnmkdwfnvkwjdfvnlkx,nvmjwnfxmv
+![Pluralsight logo](https://pluralsight2.imgix.net/assessments/images/icons/no-logo-jAtNDcyYi00ZWJ.png?w=60)
 dfvjndwflkjvndf
 nfjh bxckvjndxmfjvniwmdfgv
 Dfvjdfkvjnmxfkvnmwdfjvmgidrjng
